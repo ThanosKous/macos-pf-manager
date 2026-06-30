@@ -151,7 +151,7 @@ Use at your own risk.
 
 **PsySecOps**
 
-Security Researcher
+Python Developer • Cybersecurity Enthusiast
 
 GitHub:
 https://github.com/ThanosKous
